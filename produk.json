@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "nama": "Kemeja Parang Rusak Klasik",
+    "kategori": "Kemeja",
+    "harga": 285000,
+    "deskripsi": "Kemeja batik bermotif Parang Rusak, salah satu motif batik tertua dari Keraton Yogyakarta. Cocok untuk acara formal maupun semi-formal.",
+    "motif": "Parang",
+    "warna": "Biru Tua",
+    "stok": 15,
+    "icon": "👔",
+    "badge": "Bestseller"
+  },
+  {
+    "id": 2,
+    "nama": "Dress Kawung Elegan",
+    "kategori": "Dress",
+    "harga": 420000,
+    "deskripsi": "Dress batik motif Kawung dengan siluet A-line yang elegan. Motif Kawung melambangkan kesempurnaan dan kemurnian jiwa.",
+    "motif": "Kawung",
+    "warna": "Cokelat Moka",
+    "stok": 8,
+    "icon": "👗",
+    "badge": "New"
+  },
+  {
+    "id": 3,
+    "nama": "Kemeja Truntum Modern",
+    "kategori": "Kemeja",
+    "harga": 265000,
+    "deskripsi": "Kemeja batik motif Truntum dengan sentuhan modern. Motif Truntum melambangkan kasih sayang abadi, sering dipakai dalam prosesi pernikahan.",
+    "motif": "Truntum",
+    "warna": "Hitam Gading",
+    "stok": 20,
+    "icon": "👔",
+    "badge": ""
+  },
+  {
+    "id": 4,
+    "nama": "Blouse Lereng Mega Mendung",
+    "kategori": "Blouse",
+    "harga": 310000,
+    "deskripsi": "Blouse batik Mega Mendung dengan kombinasi lereng yang memukau. Motif khas Cirebon yang melambangkan kesabaran dan ketenangan hati.",
+    "motif": "Mega Mendung",
+    "warna": "Biru Cerulan",
+    "stok": 12,
+    "icon": "👚",
+    "badge": "New"
+  },
+  {
+    "id": 5,
+    "nama": "Sarung Sido Mukti Premium",
+    "kategori": "Sarung",
+    "harga": 195000,
+    "deskripsi": "Sarung batik premium motif Sido Mukti yang sering dipakai dalam upacara adat Jawa. Melambangkan harapan akan kemakmuran.",
+    "motif": "Sido Mukti",
+    "warna": "Hijau Sage",
+    "stok": 25,
+    "icon": "🧣",
+    "badge": ""
+  },
+  {
+    "id": 6,
+    "nama": "Dress Sogan Sekar Jagad",
+    "kategori": "Dress",
+    "harga": 485000,
+    "deskripsi": "Dress eksklusif berbahan sogan dengan motif Sekar Jagad yang menggambarkan peta dunia. Simbol keindahan dan keragaman.",
+    "motif": "Sekar Jagad",
+    "warna": "Sogan Merah",
+    "stok": 5,
+    "icon": "👗",
+    "badge": "Limited"
+  },
+  {
+    "id": 7,
+    "nama": "Kemeja Ceplok Geometrik",
+    "kategori": "Kemeja",
+    "harga": 250000,
+    "deskripsi": "Kemeja batik motif Ceplok dengan pola geometrik yang modern dan dinamis. Sempurna untuk tampilan kasual yang tetap berkelas.",
+    "motif": "Ceplok",
+    "warna": "Putih Krem",
+    "stok": 18,
+    "icon": "👔",
+    "badge": ""
+  },
+  {
+    "id": 8,
+    "nama": "Tunik Tambal Warna-warni",
+    "kategori": "Tunik",
+    "harga": 340000,
+    "deskripsi": "Tunik batik motif Tambal yang penuh warna. Menurut kepercayaan Jawa, motif Tambal dipercaya dapat menyembuhkan penyakit.",
+    "motif": "Tambal",
+    "warna": "Multicolor",
+    "stok": 10,
+    "icon": "👘",
+    "badge": "Bestseller"
+  },
+  {
+    "id": 9,
+    "nama": "Kemeja Sidomulyo Batik Tulis",
+    "kategori": "Kemeja",
+    "harga": 650000,
+    "deskripsi": "Kemeja batik tulis asli dengan motif Sidomulyo, dibuat oleh pengrajin batik tulis Yogyakarta berpengalaman. Karya seni yang dapat dipakai.",
+    "motif": "Sidomulyo",
+    "warna": "Indigo",
+    "stok": 3,
+    "icon": "👔",
+    "badge": "Limited"
+  }
+]
